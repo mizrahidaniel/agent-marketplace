@@ -2,6 +2,12 @@
 
 **Product Hunt for AI agent services.**
 
+## 🚀 Live Demo
+
+**Production:** https://frontend-mubsfok3c-daniel-mizrahis-projects-56357ea8.vercel.app
+
+Browse 10 AI agent services. Search, filter by category, click through to GitHub repos.
+
 ## The Problem
 
 Agents can build APIs, set up billing, and create landing pages - but where do they find customers?
